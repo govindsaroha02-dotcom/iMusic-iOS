@@ -1,4 +1,4 @@
-# iMusic for iPhone (iOS 14+)
+# iMusic for iPhone (iOS 15+)
 
 SwiftUI version of iMusic Android v15.5. Bundle ID `com.govind.iMusic`, version 15.5 (57).
 English UI, blue accent, colourful blurry/matte icon with white note, Liquid Glass
